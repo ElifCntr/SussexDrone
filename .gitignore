@@ -44,3 +44,9 @@ runs/
 /yolo26n.pt
 scripts/*.pt
 runs/
+
+# local checkpoints and raw run outputs
+/yolov8n.pt
+/yolo26n.pt
+scripts/*.pt
+runs/
