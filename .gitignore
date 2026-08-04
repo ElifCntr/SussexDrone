@@ -56,3 +56,5 @@ runs/
 /yolo26n.pt
 scripts/*.pt
 runs/
+!experiments/**/*.png
+experiments/
