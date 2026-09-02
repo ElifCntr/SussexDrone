@@ -58,3 +58,8 @@ scripts/*.pt
 runs/
 !experiments/**/*.png
 experiments/
+
+# local files
+CLAUDE.md
+CLAUDE.local.md
+reports/mgr/
